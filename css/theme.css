@@ -1246,6 +1246,11 @@ html[data-theme="dark"] .sky-glow {
   max-width: 100%;
 }
 
+.person-wrap picture,
+.avatar-card picture {
+  display: contents;
+}
+
 .hero-person {
   position: relative;
   z-index: 2;

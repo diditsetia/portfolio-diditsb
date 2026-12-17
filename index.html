@@ -35,6 +35,7 @@
       rel="preload"
       as="image"
       href="images/undraw/hero-didit.webp"
+      type="image/webp"
       fetchpriority="high"
     />
 
@@ -223,15 +224,21 @@
 
             <div class="hero-figure">
               <div class="person-wrap">
-                <img
-                  class="hero-person"
-                  src="images/undraw/hero-didit.webp"
-                  alt="Didit Setia Budi sitting on a cloud with a laptop"
-                  width="1184"
-                  height="844"
-                  fetchpriority="high"
-                  onerror="this.classList.add('is-missing')"
-                />
+                <picture>
+                  <source
+                    srcset="images/undraw/hero-didit.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    class="hero-person"
+                    src="images/undraw/hero-didit.png"
+                    alt="Didit Setia Budi sitting on a cloud with a laptop"
+                    width="1184"
+                    height="844"
+                    fetchpriority="high"
+                    onerror="this.classList.add('is-missing')"
+                  />
+                </picture>
               </div>
 
               <div class="hero-cta">
@@ -391,13 +398,19 @@
 
             <div class="about-side" data-reveal>
               <div class="avatar-card">
-                <img
-                  src="images/undraw/ppdiditsb.webp"
-                  alt="Illustrated portrait of Didit Setia Budi"
-                  width="419"
-                  height="452"
-                  loading="lazy"
-                />
+                <picture>
+                  <source
+                    srcset="images/undraw/ppdiditsb.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="images/undraw/ppdiditsb.png"
+                    alt="Illustrated portrait of Didit Setia Budi"
+                    width="419"
+                    height="452"
+                    loading="lazy"
+                  />
+                </picture>
                 <div class="avatar-card__text">
                   <strong>Didit Setia Budi</strong>
                   <span>Frontend &amp; Mobile Developer</span>
