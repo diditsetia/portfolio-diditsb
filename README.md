@@ -36,17 +36,19 @@ No further configuration needed.
 
 ## Replace the hero photo
 
-The hero uses `images/undraw/hero-didit.png`: a transparent cut-out of you sitting
-on a cloud, already trimmed to its content (1077 × 766 px). To swap it:
+The hero uses `images/undraw/hero-didit.webp`: a transparent cut-out of you sitting
+on a cloud, already trimmed to its content (1184 × 844 px). To swap it:
 
 1. Save the new photo as `images/undraw/hero-source.png`.
 2. Remove the background with the bundled script (uses the macOS Vision framework):
 
    ```bash
    swift tools/cutout.swift images/undraw/hero-source.png images/undraw/hero-didit.png
+   cwebp -q 90 -alpha_q 100 images/undraw/hero-didit.png -o images/undraw/hero-didit.webp
    ```
 
-   You can also export a transparent PNG from Preview, Photoshop, or Photopea.
+   You can also export a transparent PNG/WebP from Preview, Photoshop, or Photopea
+   (keep the `.webp` filename used in `index.html`).
 3. If the new file has different dimensions, update the `width` and `height`
    attributes on the `.hero-person` image in `index.html` so the layout does not
    jump while the image loads.
